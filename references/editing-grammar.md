@@ -21,3 +21,6 @@
 - Reaction shots are shorter than action shots. The face answers, the action explains.
 - Establishing shots can be long only when the place is a character.
 - Every sequence needs one longest shot. Without it, nothing has weight.
+
+## Declared intent
+A cut off every beat and subdivision can be the strongest cut in the piece — shock, comedy, a story turn against the music. It earns its place by being chosen and declared (`"intent": "expressive"` in cut_check), not by being excused afterwards. The same holds for a missing breathing hold or a slow open: declare the intent and the reason, or fix the cut.

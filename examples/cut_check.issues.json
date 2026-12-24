@@ -1,0 +1,1 @@
+{"_comment": "Golden failing input: must FAIL (exit 1) - off-grid cuts, metronome lengths, no hold.", "mode": "music", "bpm": 120, "fps": 30, "cuts": [0, 41, 82, 123], "duration_frames": 164}

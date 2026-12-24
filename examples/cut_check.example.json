@@ -1,0 +1,1 @@
+{"_comment":"Golden input: must PASS (exit 0). 120 BPM at 29.97 fps, eighth-note grid, one declared expressive cut.","bpm":120,"cuts":[0,30,75,{"frame":112,"intent":"expressive"},180],"duration_frames":270,"format":"reel","fps":29.97,"meter":"4/4","mode":"music","offset_frames":0,"subdivision":2}

@@ -27,3 +27,6 @@
 ## Product and UI film
 - Cursor or prompt moves like a hand: anticipation, overshoot, settle.
 - Feature reveals on phrase boundaries, one feature per bar.
+
+## Intent beats the mechanical rule
+Hook and hold numbers above are defaults per format, not laws. A calm spec spot may open slowly on purpose; a continuous camera move may need no separate breathing hold; a breathless montage may hold nothing. When the piece wants that, declare it with the reason (`"declared": {"slow_hook": "...", "no_hold": "..."}` in cut_check, and say it in the edit notes) so reviewers and the gate read intent, not failure. Undeclared is what gets flagged. The hook allowance cut_check applies by format: reel/real-estate/map/product 2s, talking-head 3s, spec-spot 4s.
